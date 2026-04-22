@@ -1,0 +1,110 @@
+{
+  "name": "Swapnil Patil",
+  "role": "B.Tech Computer Engineering Student · Web Developer",
+  "about": "Second Year B.Tech Computer Engineering student at Rajarambapu Institute of Technology with a strong CGPA of 9.05. I have solid fundamentals in C/C++ and hands-on experience in front-end web development using HTML, CSS, Tailwind CSS, and JavaScript. I'm passionate about IoT, embedded systems, and automation — and enjoy building real-world engineering solutions that solve meaningful problems.",
+  "contact": {
+    "email": "swapnilpatil2737@gmail.com",
+    "phone": "+91 9075178181",
+    "linkedin": "https://linkedin.com/in/swapnilpatil27",
+    "github": "https://github.com/swapnil2737"
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Computer Engineering",
+      "minor": "Minor in Mechatronics Engineering",
+      "institute": "Rajarambapu Institute of Technology, Rajaramnagar",
+      "year": "2024 – 2028",
+      "score": "CGPA: 9.05"
+    },
+    {
+      "degree": "Higher Secondary Education (12th)",
+      "minor": "",
+      "institute": "Chate Junior College of Science, Kolhapur",
+      "year": "2024",
+      "score": "80.8%"
+    },
+    {
+      "degree": "Secondary Education (10th)",
+      "minor": "",
+      "institute": "Sanjeevan Public School, Panhala",
+      "year": "2022",
+      "score": "87.0%"
+    }
+  ],
+  "skillGroups": [
+    {
+      "label": "Programming Languages",
+      "type": "normal",
+      "skills": ["C", "C++", "JavaScript", "Basic Python"]
+    },
+    {
+      "label": "Web Technologies",
+      "type": "highlight",
+      "skills": ["HTML5", "CSS3", "Tailwind CSS"]
+    },
+    {
+      "label": "Core Concepts",
+      "type": "normal",
+      "skills": ["Data Structures & Algorithms", "DOM Manipulation", "Responsive Design", "Event Handling"]
+    },
+    {
+      "label": "Other Skills",
+      "type": "normal",
+      "skills": ["Team Management", "Leadership", "Quick Learning"]
+    }
+  ],
+  "skillBars": [
+    { "name": "HTML / CSS", "level": 90 },
+    { "name": "JavaScript", "level": 75 },
+    { "name": "C / C++", "level": 80 },
+    { "name": "Tailwind CSS", "level": 70 }
+  ],
+  "projects": [
+    {
+      "title": "Smart Bus Seat Tracking & Reserved Seat System",
+      "semester": "Semester 2",
+      "desc": "Built a prototype to automate seat allocation and monitor occupancy in public transport using RFID and turnstile-based passenger counting.",
+      "points": [
+        "Used RFID technology for reserved seat identification",
+        "Implemented turnstile gate mechanism for passenger counting",
+        "Improved efficiency of public transport seat management"
+      ]
+    },
+    {
+      "title": "Energy Generation Using Piezoelectric Plates",
+      "semester": "Semester 3",
+      "desc": "Developed a low-cost clean energy model that generates electricity from pressure using piezoelectric plates.",
+      "points": [
+        "Stored generated energy in lithium-ion cells",
+        "Demonstrated applications for sustainable development"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Organizer, Documentation Head",
+      "org": "VivekVahini Student Activities & Workshops",
+      "period": "2024 – Present",
+      "points": [
+        "Organized workshops and discussion sessions for students",
+        "Participated in 20+ discussion sessions, group activities, and debates"
+      ]
+    },
+    {
+      "role": "Assistant Technical Lead",
+      "org": "Oyster Kode Club, RIT",
+      "period": "2024 – Present",
+      "points": [
+        "Practice Data Structures and Algorithms through regular problem-solving sessions",
+        "Work on guided projects and participate in workshops and technical activities"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "icon": "🏆",
+      "title": "Code 404 — 1st Rank",
+      "desc": "Secured 1st position in Code 404 coding competition at RIT, 2024"
+    }
+  ]
+}
